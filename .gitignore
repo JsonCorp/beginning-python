@@ -1,0 +1,19 @@
+# 파이썬 실행 결과
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# 가상환경
+.venv/
+venv/
+
+# 비밀 값과 개인 데이터
+.env
+.env.*
+*.db
+*.sqlite3
+
+# 편집기
+.idea/
+.vscode/
